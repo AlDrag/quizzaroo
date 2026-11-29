@@ -1,6 +1,12 @@
 {
   "stories": [
     {
+      "id": "361058466",
+      "title": "Stuff quiz: Morning trivia challenge: November 30, 2026",
+      "datetime_iso8601": "20261130T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/DVREmBXD"
+    },
+    {
       "id": "361057548",
       "title": "Stuff quiz: Kids trivia challenge: November 29, 2026",
       "datetime_iso8601": "20261129T150000+1300",
@@ -215,12 +221,6 @@
       "title": "Stuff quiz: Morning trivia challenge: November 18, 2026",
       "datetime_iso8601": "20261118T040000+1300",
       "embed": "https://www.riddle.com/embed/a/3Ls67E8J"
-    },
-    {
-      "id": "361054599",
-      "title": "Stuff Quiz: Afternoon trivia challenge November 17, 2026",
-      "datetime_iso8601": "20261117T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/WUGoyRKk"
     },
     {
       "id": "361053629",
