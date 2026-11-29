@@ -1,6 +1,18 @@
 {
   "stories": [
     {
+      "id": "361057548",
+      "title": "Stuff quiz: Kids trivia challenge: November 29, 2026",
+      "datetime_iso8601": "20261129T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/kPxBQy86"
+    },
+    {
+      "id": "361052241",
+      "title": "Stuff Quiz: The Really Hard Word: November 29, 2026",
+      "datetime_iso8601": "20261129T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/Yq8xTZv7"
+    },
+    {
       "id": "361064382",
       "title": "Stuff quiz: The week that was news quiz for November 29, 2026",
       "datetime_iso8601": "20261129T040000+1300",
@@ -211,12 +223,6 @@
       "embed": "https://www.riddle.com/embed/a/WUGoyRKk"
     },
     {
-      "id": "361049700",
-      "title": "Stuff Quiz: The Hard Word: November 17, 2026",
-      "datetime_iso8601": "20261117T090000+1300",
-      "embed": "https://www.riddle.com/embed/a/Fqmi1A68"
-    },
-    {
       "id": "361053629",
       "title": "Stuff quiz: Kids trivia challenge: November 15, 2026",
       "datetime_iso8601": "20261115T150000+1300",
@@ -257,12 +263,6 @@
       "title": "<strong id=\"strong\">Discover your perfect summer wine in two minutes</strong>",
       "datetime_iso8601": "20261105T082001+1300",
       "embed": "https://www.riddle.com/embed/a/424SHTN0"
-    },
-    {
-      "id": "361047974",
-      "title": "Stuff quiz: Kids trivia challenge: November 1, 2026",
-      "datetime_iso8601": "20261101T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/NqNij9ED"
     },
     {
       "id": "361034784",
