@@ -1,6 +1,24 @@
 {
   "stories": [
     {
+      "id": "361060845",
+      "title": "Stuff Quiz: Afternoon trivia challenge December 4, 2026",
+      "datetime_iso8601": "20261204T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/eMvuz2rl"
+    },
+    {
+      "id": "361055118",
+      "title": "Stuff Quiz: The Hard Word: December 4, 2026",
+      "datetime_iso8601": "20261204T090000+1300",
+      "embed": "https://www.riddle.com/embed/a/Jf9f70M5"
+    },
+    {
+      "id": "361058485",
+      "title": "Stuff quiz: Morning trivia challenge: December 4, 2026",
+      "datetime_iso8601": "20261204T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/fN1tLSII"
+    },
+    {
       "id": "361060785",
       "title": "Stuff Quiz: Afternoon trivia challenge December 3, 2026",
       "datetime_iso8601": "20261203T150000+1300",
@@ -185,24 +203,6 @@
       "title": "Stuff Quiz: The Hard Word: November 24, 2026",
       "datetime_iso8601": "20261124T090000+1300",
       "embed": "https://www.riddle.com/embed/a/wczAwkXs"
-    },
-    {
-      "id": "361057533",
-      "title": "Stuff quiz: Morning trivia challenge: November 24, 2026",
-      "datetime_iso8601": "20261124T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/jdSlf65W"
-    },
-    {
-      "id": "361057077",
-      "title": "Stuff Quiz: Afternoon trivia challenge November 23, 2026",
-      "datetime_iso8601": "20261123T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/pqA2iNQT"
-    },
-    {
-      "id": "361052229",
-      "title": "Stuff Quiz: The Hard Word: November 23, 2026",
-      "datetime_iso8601": "20261123T090000+1300",
-      "embed": "https://www.riddle.com/embed/a/HDYbNXss"
     },
     {
       "id": "361055028",
