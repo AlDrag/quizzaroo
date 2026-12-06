@@ -1,6 +1,18 @@
 {
   "stories": [
     {
+      "id": "361058498",
+      "title": "Stuff quiz: Kids trivia challenge: December 6, 2026",
+      "datetime_iso8601": "20261206T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/YikKt2b6"
+    },
+    {
+      "id": "361055123",
+      "title": "Stuff Quiz: The Really Hard Word: December 6, 2026",
+      "datetime_iso8601": "20261206T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/ZmReUlX5"
+    },
+    {
       "id": "361067316",
       "title": "Stuff quiz: The week that was news quiz for December 6, 2026",
       "datetime_iso8601": "20261206T084452+1300",
@@ -211,12 +223,6 @@
       "embed": "https://www.riddle.com/embed/a/3e39zvTi"
     },
     {
-      "id": "361057266",
-      "title": "Stuff Quiz: Afternoon trivia challenge November 24, 2026",
-      "datetime_iso8601": "20261124T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/dLySx5tF"
-    },
-    {
       "id": "361055028",
       "title": "Stuff quiz: Kids trivia challenge: November 22, 2026",
       "datetime_iso8601": "20261122T150000+1300",
@@ -251,12 +257,6 @@
       "title": "Stuff quiz: Weekender trivia challenge: November 14, 2026",
       "datetime_iso8601": "20261114T040000+1300",
       "embed": "https://www.riddle.com/embed/a/fhh4DITS"
-    },
-    {
-      "id": "361050864",
-      "title": "Stuff quiz: Kids trivia challenge: November 8, 2026",
-      "datetime_iso8601": "20261108T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/43qOCa0o"
     },
     {
       "id": "361052395",
