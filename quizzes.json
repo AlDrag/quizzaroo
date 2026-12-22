@@ -1,6 +1,24 @@
 {
   "stories": [
     {
+      "id": "361064152",
+      "title": "Stuff Quiz: The Hard Word: December 22, 2026",
+      "datetime_iso8601": "20261222T090000+1300",
+      "embed": "https://www.riddle.com/embed/a/Ek4ksL3z"
+    },
+    {
+      "id": "361065143",
+      "title": "Test your knowledge of Christmas songs",
+      "datetime_iso8601": "20261222T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/JfjjlZGD"
+    },
+    {
+      "id": "361064909",
+      "title": "Stuff quiz: Morning trivia challenge: December 22, 2026",
+      "datetime_iso8601": "20261222T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/NBNTZwaJ"
+    },
+    {
       "id": "361068165",
       "title": "Stuff Quiz: Afternoon trivia challenge December 21, 2026",
       "datetime_iso8601": "20261221T150000+1300",
@@ -203,24 +221,6 @@
       "title": "Stuff quiz: Morning trivia challenge: December 10, 2026",
       "datetime_iso8601": "20261210T040000+1300",
       "embed": "https://www.riddle.com/embed/a/J18SpUCV"
-    },
-    {
-      "id": "361063636",
-      "title": "Stuff Quiz: Afternoon trivia challenge December 9, 2026",
-      "datetime_iso8601": "20261209T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/JxUjRICQ"
-    },
-    {
-      "id": "361058534",
-      "title": "Stuff Quiz: The Hard Word: December 9, 2026",
-      "datetime_iso8601": "20261209T090000+1300",
-      "embed": "https://www.riddle.com/embed/a/OzLx7Sqh"
-    },
-    {
-      "id": "361059958",
-      "title": "Stuff quiz: Morning trivia challenge: December 9, 2026",
-      "datetime_iso8601": "20261209T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/77A30NMF"
     },
     {
       "id": "361058498",
