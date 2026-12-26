@@ -1,6 +1,12 @@
 {
   "stories": [
     {
+      "id": "361074570",
+      "title": "Stuff quiz: The week that was news quiz for December 27, 2026",
+      "datetime_iso8601": "20261227T041442+1300",
+      "embed": "https://www.riddle.com/embed/a/LB0yUFnp"
+    },
+    {
       "id": "361064190",
       "title": "Stuff Quiz: The Really Hard Word: December 26, 2026",
       "datetime_iso8601": "20261226T150000+1300",
@@ -251,12 +257,6 @@
       "title": "Stuff quiz: Kids trivia challenge: November 29, 2026",
       "datetime_iso8601": "20261129T150000+1300",
       "embed": "https://www.riddle.com/embed/a/kPxBQy86"
-    },
-    {
-      "id": "361064382",
-      "title": "Stuff quiz: The week that was news quiz for November 29, 2026",
-      "datetime_iso8601": "20261129T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/NUDz5YrJ"
     },
     {
       "id": "361052395",
