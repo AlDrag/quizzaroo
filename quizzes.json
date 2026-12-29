@@ -1,6 +1,12 @@
 {
   "stories": [
     {
+      "id": "361071219",
+      "title": "Stuff Quiz: Afternoon trivia challenge December 29, 2026",
+      "datetime_iso8601": "20261229T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/iHJXFDP1"
+    },
+    {
       "id": "361066887",
       "title": "Stuff Quiz: The Hard Word: December 29, 2026",
       "datetime_iso8601": "20261229T090000+1300",
@@ -215,12 +221,6 @@
       "title": "Stuff Quiz: The Hard Word: December 17, 2026",
       "datetime_iso8601": "20261217T090000+1300",
       "embed": "https://www.riddle.com/embed/a/GuZUZnzT"
-    },
-    {
-      "id": "361064178",
-      "title": "Stuff quiz: Morning trivia challenge: December 17, 2026",
-      "datetime_iso8601": "20261217T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/H8rXvbUJ"
     },
     {
       "id": "361059979",
