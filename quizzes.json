@@ -1,6 +1,24 @@
 {
   "stories": [
     {
+      "id": "361066893",
+      "title": "Stuff Quiz: The Hard Word: December 31, 2026",
+      "datetime_iso8601": "20261231T090000+1300",
+      "embed": "https://www.riddle.com/embed/a/R7gZqF1V"
+    },
+    {
+      "id": "361068868",
+      "title": "What was life in New Zealand like in the 60s?",
+      "datetime_iso8601": "20261231T040000+1300",
+      "embed": ""
+    },
+    {
+      "id": "361065117",
+      "title": "Stuff quiz: Morning trivia challenge: December 31, 2026",
+      "datetime_iso8601": "20261231T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/dh2z5y0f"
+    },
+    {
       "id": "361071420",
       "title": "Stuff Quiz: Afternoon trivia challenge December 30, 2026",
       "datetime_iso8601": "20261230T150000+1300",
@@ -199,28 +217,10 @@
       "embed": "https://www.riddle.com/embed/a/MDM3lJtC"
     },
     {
-      "id": "361061239",
-      "title": "Stuff Quiz: The Really Hard Word: December 19, 2026",
-      "datetime_iso8601": "20261219T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/DhGg0gws"
-    },
-    {
       "id": "361064185",
       "title": "Stuff quiz: Weekender trivia challenge: December 19, 2026",
       "datetime_iso8601": "20261219T040000+1300",
       "embed": "https://www.riddle.com/embed/a/peoykQ4O"
-    },
-    {
-      "id": "361066613",
-      "title": "Stuff Quiz: Afternoon trivia challenge December 18, 2026",
-      "datetime_iso8601": "20261218T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/5JXE7Rhs"
-    },
-    {
-      "id": "361061236",
-      "title": "Stuff Quiz: The Hard Word: December 18, 2026",
-      "datetime_iso8601": "20261218T090000+1300",
-      "embed": "https://www.riddle.com/embed/a/2SBIJqAb"
     },
     {
       "id": "361059979",
