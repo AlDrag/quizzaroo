@@ -1,6 +1,18 @@
 {
   "stories": [
     {
+      "id": "361071782",
+      "title": "Stuff Quiz: Afternoon trivia challenge January 1, 2027",
+      "datetime_iso8601": "20270101T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/ojdQvFqe"
+    },
+    {
+      "id": "361069638",
+      "title": "Stuff Quiz: 2026, the year that was",
+      "datetime_iso8601": "20270101T130000+1300",
+      "embed": "https://www.riddle.com/embed/a/boEr3aNU"
+    },
+    {
       "id": "361066900",
       "title": "Stuff Quiz: The Hard Word: January 1, 2027",
       "datetime_iso8601": "20270101T090000+1300",
@@ -191,18 +203,6 @@
       "title": "Test your knowledge of Christmas songs",
       "datetime_iso8601": "20261222T040000+1300",
       "embed": "https://www.riddle.com/embed/a/JfjjlZGD"
-    },
-    {
-      "id": "361064909",
-      "title": "Stuff quiz: Morning trivia challenge: December 22, 2026",
-      "datetime_iso8601": "20261222T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/NBNTZwaJ"
-    },
-    {
-      "id": "361068165",
-      "title": "Stuff Quiz: Afternoon trivia challenge December 21, 2026",
-      "datetime_iso8601": "20261221T150000+1300",
-      "embed": "https://www.riddle.com/embed/a/ZRVbjb2y"
     },
     {
       "id": "361064189",
