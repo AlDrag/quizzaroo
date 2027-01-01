@@ -1,6 +1,12 @@
 {
   "stories": [
     {
+      "id": "361065123",
+      "title": "Stuff quiz: Weekender trivia challenge: January 2, 2027",
+      "datetime_iso8601": "20270102T040000+1300",
+      "embed": "https://www.riddle.com/embed/a/9S4HSAJc"
+    },
+    {
       "id": "361071782",
       "title": "Stuff Quiz: Afternoon trivia challenge January 1, 2027",
       "datetime_iso8601": "20270101T150000+1300",
@@ -251,12 +257,6 @@
       "title": "Stuff quiz: The week that was news quiz for December 6, 2026",
       "datetime_iso8601": "20261206T084452+1300",
       "embed": "https://www.riddle.com/embed/a/ekGo0Xfy"
-    },
-    {
-      "id": "361058492",
-      "title": "Stuff quiz: Weekender trivia challenge: December 5, 2026",
-      "datetime_iso8601": "20261205T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/jxvY57tr"
     },
     {
       "id": "361052395",
