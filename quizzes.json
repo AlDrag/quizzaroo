@@ -1,6 +1,12 @@
 {
   "stories": [
     {
+      "id": "361066903",
+      "title": "Stuff Quiz: The Really Hard Word: January 2, 2027",
+      "datetime_iso8601": "20270102T150000+1300",
+      "embed": "https://www.riddle.com/embed/a/zS1CtLmm"
+    },
+    {
       "id": "361065123",
       "title": "Stuff quiz: Weekender trivia challenge: January 2, 2027",
       "datetime_iso8601": "20270102T040000+1300",
@@ -203,12 +209,6 @@
       "title": "Stuff Quiz: The Hard Word: December 22, 2026",
       "datetime_iso8601": "20261222T090000+1300",
       "embed": "https://www.riddle.com/embed/a/Ek4ksL3z"
-    },
-    {
-      "id": "361065143",
-      "title": "Test your knowledge of Christmas songs",
-      "datetime_iso8601": "20261222T040000+1300",
-      "embed": "https://www.riddle.com/embed/a/JfjjlZGD"
     },
     {
       "id": "361064189",
